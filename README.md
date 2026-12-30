@@ -1,4 +1,4 @@
-# jeu-automatismes-1ére
+# jeu-automatismes
 jeu d'automatismes
 
 
